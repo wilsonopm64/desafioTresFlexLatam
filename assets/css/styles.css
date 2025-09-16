@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+   font-size:62.5%;
+}
+
+body {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+    background-image: url(../img/backgroundGrass.jpg);
+}
+
+.header {
+    display: flex;
+    flex-direction:column;
+       
+}
+
+.header h1 {
+    font-family: raleway, sans-serif;
+    font-size: 5rem;
+    font-weight: normal;
+    background-color: black;
+    text-align: center;
+}
+
+main {
+    background-color: black;
+}
+
+.coment {
+    display: flex;
+    
+}
+
+.textImg {
+    font-family: raleway, light;
+    font-size: 1.6rem;
+    padding: 7.6rem 10rem 7.5rem 10rem;
+   
+}
+
+.coment img {
+    width: 40rem;
+    padding-top:5rem ;
+    padding-right: 10rem;
+    padding-bottom:7.6rem ;
+}
+
+.caracteristicas {
+    background-color:#1E1A13;
+    height: 34rem;
+}
+
+.caracteristicas h2 {
+    font-family: raleway, sans-serif;
+    font-size: 4rem;
+    font-weight: normal;
+    padding-top: 7.5rem;
+    text-align: center;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-around;
+    padding: 5rem 5rem 0 12rem;
+}
+
+.iconItem {
+    text-align: center;
+}
+
+.iconItem i {
+    font-size:3.8rem ;
+    
+}
+
+.iconItem p {
+    font-family: raleway, sans-serif;
+    font-size: 2.5rem;
+    font-weight:lighter;
+    padding-top: 1.6rem;
+}
+
+.galery {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding: 7.3rem 18rem 7.3rem 18rem;
+}
+
+.galery img {
+    width: 32%;
+}
+
+footer {
+    height: 10rem;
+    background-color:#1E1A13;
+    text-align: center;
+}
+
+footer a {
+    display: block;
+    font-family:raleway, sans-serif;
+    font-size: 2rem;
+    font-weight: lighter; 
+    color: white;
+    text-decoration: none;
+    padding-top: 4rem;    
+}
+
+footer a:hover {
+    color: aqua;
+}
+
